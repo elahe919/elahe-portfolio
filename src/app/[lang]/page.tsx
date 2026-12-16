@@ -79,9 +79,9 @@ export default async function Home({
         </div>
       </section>
 
-      <footer className="border-t border-[#E5EAE4] px-6 py-7 text-center text-sm text-[#758078]">
+      {/* <footer className="border-t border-[#E5EAE4] px-6 py-7 text-center text-sm text-[#758078]">
         © {new Date().getFullYear()} {t.name}. {t.footer.rights}
-      </footer>
+      </footer> */}
     </main>
   );
 }
